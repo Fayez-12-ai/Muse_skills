@@ -1,0 +1,5 @@
+name: "web_scraping"
+title: "Web Scraping"
+description: "Extract structured data such as product names and prices from public web pages into tables, CSV, or JSON, within site terms and rate limits."
+category: "Work and knowledge"
+include_in_prompt: false

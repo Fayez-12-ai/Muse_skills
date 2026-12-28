@@ -1,0 +1,5 @@
+name: "video_prompt"
+title: "Video Prompt"
+description: "Write six-part video generation prompts covering duration, character, scene, rhythm, camera, and sound, then inspect and stitch scenes into a final cut."
+category: "Creation"
+include_in_prompt: false

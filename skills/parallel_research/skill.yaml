@@ -1,0 +1,5 @@
+name: "parallel_research"
+title: "Parallel Research"
+description: "Research a question across many web sources in parallel and synthesize an evidence table, for competitor research, comparisons, and broad fact gathering."
+category: "Work and knowledge"
+include_in_prompt: false

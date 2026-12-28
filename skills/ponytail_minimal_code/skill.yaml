@@ -1,0 +1,5 @@
+name: "ponytail_minimal_code"
+title: "Ponytail Minimal Code"
+description: "Write the minimum code that works by climbing a reuse ladder before adding code, and review diffs for over-engineering, without cutting safety or validation."
+category: "Work and knowledge"
+include_in_prompt: false

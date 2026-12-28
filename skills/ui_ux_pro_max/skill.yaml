@@ -1,0 +1,5 @@
+name: "ui_ux_pro_max"
+title: "UI/UX Pro Max"
+description: "Design professional interfaces with a chosen style direction, design tokens, RTL Arabic support, and mobile plus desktop layout checks, for dashboards, pages, and apps."
+category: "Creation"
+include_in_prompt: false

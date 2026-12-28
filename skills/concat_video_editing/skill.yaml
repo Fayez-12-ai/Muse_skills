@@ -1,0 +1,5 @@
+name: "concat_video_editing"
+title: "Concat Video Editing"
+description: "Edit video from a text brief by trimming, joining, captioning, titling, and exporting clips with local tools, with frame checks before delivery."
+category: "Creation"
+include_in_prompt: false

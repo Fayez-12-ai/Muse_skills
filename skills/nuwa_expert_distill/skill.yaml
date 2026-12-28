@@ -1,0 +1,5 @@
+name: "nuwa_expert_distill"
+title: "Nuwa Expert Distill"
+description: "Distill an expert's mental models, decision heuristics, and expression style from primary sources into a reusable skill with stated limits."
+category: "Work and knowledge"
+include_in_prompt: false
